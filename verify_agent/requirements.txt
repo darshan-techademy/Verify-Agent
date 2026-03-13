@@ -1,0 +1,7 @@
+django
+djangorestframework
+celery
+redis
+pytesseract
+Pillow
+psycopg2-binary
